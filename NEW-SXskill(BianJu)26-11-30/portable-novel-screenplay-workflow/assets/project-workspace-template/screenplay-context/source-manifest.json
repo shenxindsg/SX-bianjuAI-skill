@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "project_id": "replace-with-project-id",
+  "authority_order": ["user_confirmation", "decision_log", "confirmed_knowledge_base", "entity_index", "chapter_source", "legacy_material"],
+  "sources": [
+    {"id": "SRC-NOVEL", "role": "chapter_source", "path": "source/chapters/", "status": "required"},
+    {"id": "SRC-CANON", "role": "confirmed_knowledge_base", "path": "canon/knowledge/", "status": "optional"},
+    {"id": "SRC-DECISION", "role": "decision_log", "path": "canon/decisions/decision-log.md", "status": "optional"}
+  ],
+  "conflict_register": "canon/conflicts/conflict-register.md"
+}

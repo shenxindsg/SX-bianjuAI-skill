@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "project_id": "replace-with-project-id",
+  "mode": "structured",
+  "active_paths": {
+    "chapter_source": "source/chapters/",
+    "author_notes": "source/notes/",
+    "knowledge_base": "canon/knowledge/",
+    "decision_log": "canon/decisions/decision-log.md",
+    "entity_index": "canon/indexes/",
+    "conflict_register": "canon/conflicts/conflict-register.md",
+    "production_assets": "production-assets/",
+    "screenplay_context": "screenplay-context/"
+  },
+  "delivery": {
+    "screenplay_output": "deliveries/screenplays/",
+    "director_handoff_output": "screenplay-context/handoffs/",
+    "filename_pattern": "{source_stem}[剧本].md"
+  }
+}

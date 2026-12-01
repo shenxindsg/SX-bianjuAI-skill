@@ -1,0 +1,4 @@
+interface:
+  display_name: "通用小说编剧工作流"
+  short_description: "从小说原文、知识库到可表演剧本的通用结构化工作流。"
+  default_prompt: "Use -novel-screenplay-workflow to set up a project or adapt a novel into a verified performable screenplay."
