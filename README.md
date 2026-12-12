@@ -18,6 +18,7 @@
 Agent 可以自动阅读和归类原文，但不会把猜测伪装成事实。原文明确内容、推断内容、冲突内容和待确认项会被分开记录。
 
 ## 快速开始
+(第一次使用请先阅读first-use-guide.md文件)
 
 1. 将 assets/project-workspace-template/ 复制到你的项目根目录。
 2. 将小说原文放入 source/chapters/（章节）。
